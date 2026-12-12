@@ -1,4 +1,4 @@
-package in.nijatva.qr.ui
+package `in`.nijatva.qr.ui
 
 import android.content.Intent
 import androidx.compose.foundation.Canvas
@@ -29,7 +29,7 @@ import com.google.zxing.BarcodeFormat
 import com.google.zxing.EncodeHintType
 import com.google.zxing.common.BitMatrix
 import com.google.zxing.qrcode.QRCodeWriter
-import in.nijatva.qr.R
+import `in`.nijatva.qr.R
 
 /**
  * Text in, QR out.
